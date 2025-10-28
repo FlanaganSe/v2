@@ -7,7 +7,7 @@
     "moduleResolution": "nodenext",
     "outDir": "./dist",
     "allowSyntheticDefaultImports": true,
-    "jsx": "react"
+    "jsx": "react-jsx"
   },
   "include": ["src"],
   "exclude": []

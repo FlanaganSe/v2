@@ -1,7 +1,7 @@
 import { dim } from "colorette";
-import { Text } from "ink";
+import { Box, Text } from "ink";
 import Spinner from "ink-spinner";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useBus } from "../../bus.js";
 import { useFunctions } from "../../constructs/Function.js";
 import { Colors } from "../colors.js";
@@ -146,7 +146,7 @@ export function Functions() {
       {Object.values(functions)
         .filter((f) => Date.now() - f.started >= 500)
         .map((evt) => (
-          <React.Fragment key={evt.requestID}>
+          <Box key={evt.requestID} flexDirection="column">
             <Text>
               {"  "}
               <Spinner />
@@ -160,7 +160,7 @@ export function Functions() {
               </Text>
             ))}
             <Text> </Text>
-          </React.Fragment>
+          </Box>
         ))}
     </>
   );

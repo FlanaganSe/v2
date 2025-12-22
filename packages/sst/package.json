@@ -86,7 +86,7 @@
     "graphql": "*",
     "graphql-yoga": "^3.9.0",
     "immer": "9",
-    "ink": "^4.0.0",
+    "ink": "^5.0.0",
     "ink-spinner": "^5.0.0",
     "kysely": "^0.25.0",
     "kysely-codegen": "^0.10.1",
